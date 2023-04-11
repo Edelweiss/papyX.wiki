@@ -48,6 +48,7 @@ papy:range($from, $to)
 ```
 
 ### 📜 update images
+⚠️ ACHTUNG: Benutzt keinen echten FODS-Reader! Spalten müssen gefüllt und vertikal aneinandergrenzende Zelleninhalte müssen verschieden sein.
 
 | Parameter         | Description | Example  |
 | ----------------- |:-------------:| -----:|
