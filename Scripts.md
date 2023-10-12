@@ -75,5 +75,5 @@ java -Xms512m -Xmx1536m net.sf.saxon.Transform -o:data/IDNOS.xml -it:GET_IDNOS -
 using the script for updating images
 
 ```
-java -Xms1024m -Xmx2536m net.sf.saxon.Transform -o:../data/updateImageUrls.csv -it:UPDATE_IMAGES -xsl:updateImageUrls.xsl DATA_FILE=../data/EMPTY.fods KILL_URL=163.1.169.40/cgi-bin/library
+java -Xms1024m -Xmx2536m net.sf.saxon.Transform -o:../data/updateImageUrls.csv -it:DELETE_IMAGES -xsl:updateImageUrls.xsl KILL_URL=163.1.169.40/cgi-bin/library
 ```
