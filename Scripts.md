@@ -77,3 +77,24 @@ using the script for updating images
 ```
 java -Xms1024m -Xmx2536m net.sf.saxon.Transform -o:../data/updateImageUrls.csv -it:DELETE_IMAGES -xsl:updateImageUrls.xsl DATA_FILE=../data/EMPTY.fods KILL_URL=163.1.169.40/cgi-bin/library
 ```
+
+### 📜 pylon2csv (BOEP)
+
+as a preparation for importing Pylon/BOEP data into Beehive
+
+you need
+* a biblio id (e.g. 97060 for BOEP 12 [https://papyri.info/biblio/97060])
+* a compilation id (e.g. 33 for BOEP 12)
+
+create new compilation in Beehive
+
+```
+SELECT * FROM `compilation` WHERE `collection` LIKE 'BOEP' 
+
+INSERT INTO `compilation` (`id`, `volume`, `start`, `end`, `publication`, `fascicle`, `title`, `collection`, `item`, `short`) VALUES (NULL, '1120', '2024-12-01', '2024-12-01', '2024-12-01', NULL, 'Bulletin of Online Emendations to Papyri 12', 'BOEP', '12', 'BOEP 12'); 
+```
+place ```pylon.xml``` in data folder of papyX project and run script
+
+```
+java -Xms512m -Xmx1536m net.sf.saxon.Transform -o:data/pylon2csv.csv -it:PYLONxCSV  -xsl:xslt/pylon2csv.xsl
+```
