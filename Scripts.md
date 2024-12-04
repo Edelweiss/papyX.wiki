@@ -84,7 +84,7 @@ as a preparation for importing Pylon/BOEP data into Beehive
 
 you need
 * a biblio id (e.g. 97060 for BOEP 12 [https://papyri.info/biblio/97060])
-* a compilation id (e.g. 33 for BOEP 12)
+* a compilation id (e.g. 33 for BOEP 12 [beehive.compilation::id])
 
 create new compilation in Beehive
 
