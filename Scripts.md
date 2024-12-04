@@ -96,5 +96,5 @@ INSERT INTO `compilation` (`id`, `volume`, `start`, `end`, `publication`, `fasci
 place ```pylon.xml``` in data folder of papyX project and run script
 
 ```
-java -Xms512m -Xmx1536m net.sf.saxon.Transform -o:data/pylon2csv.csv -it:PYLONxCSV  -xsl:xslt/pylon2csv.xsl
+java -Xms512m -Xmx1536m net.sf.saxon.Transform -o:data/pylon2csv.csv -it:PYLONxCSV  -xsl:xslt/pylon2csv.xsl SOURCE=97060 COMPILATION_ID=33
 ```
