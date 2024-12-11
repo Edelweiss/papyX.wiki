@@ -127,6 +127,23 @@ update ```BEEHIVE_EDITON.xml``` in ```papyX/data```
 SELECT CONCAT_WS('', '<edition id="', id, '" title="', title, '"/>') FROM `edition`;
 ```
 
+BEEHIVE_EDITION.xml
+
+```xml
+<list>
+    <edition id="1" title="Allgemeines"/>
+    <edition id="2" title="P. Aberd."/>
+    <edition id="731" title="P. Baden 1"/>
+    <edition id="3" title="P. Abinn."/>
+    <edition id="4" title="P. Achmîm"/>
+    <!-- -->
+    <edition id="715" title="ZPE 200"/>
+    <edition id="703" title="ZPE 202"/>
+    <edition id="704" title="ZPE 203"/>
+    <edition id="740" title="Trismegistos"/>
+</list>
+```
+
 #### ❹ run conversion script
 
 place ```pylon.xml``` in data folder of papyX project and run script
