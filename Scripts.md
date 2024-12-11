@@ -88,7 +88,7 @@ you need
 
 create new compilation in Beehive
 
-```
+```sql
 SELECT * FROM `compilation` WHERE `collection` LIKE 'BOEP' 
 
 INSERT INTO `compilation` (`id`, `volume`, `start`, `end`, `publication`, `fascicle`, `title`, `collection`, `item`, `short`) VALUES (NULL, '1120', '2024-12-01', '2024-12-01', '2024-12-01', NULL, 'Bulletin of Online Emendations to Papyri 12', 'BOEP', '12', 'BOEP 12'); 
@@ -98,6 +98,22 @@ update ```BEEHIVE_REGISTER.xml``` in ```papyX/data```
 
 ```sql
 SELECT CONCAT_WS('', '<register id="', id, '" tm="', tm, '" hgv="', hgv, '" ddb="', ddb, '" dclp="', dclp, '"/>') FROM `register`;
+```
+
+BEEHIVE_REGISTER.xml
+
+```xml
+<list>
+    <register id="1" tm="1" hgv="1" ddb="p.adl;;G2" dclp=""/>
+    <register id="2" tm="10" hgv="10" ddb="p.adl;;G10" dclp=""/>
+    <register id="3" tm="100" hgv="100" ddb="p.stras;2;83" dclp=""/>
+
+    <!-- ... -->
+
+    <register id="85334" tm="702430" hgv="" ddb="" dclp="tm;;702430"/>
+    <register id="85335" tm="786064" hgv="" ddb="" dclp="psi;17;1673"/>
+    <register id="85336" tm="64525" hgv="64525" ddb="mper.ns;13;7" dclp="tm;;64525"/>
+</list>
 ```
 
 
