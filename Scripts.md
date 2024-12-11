@@ -80,6 +80,8 @@ java -Xms1024m -Xmx2536m net.sf.saxon.Transform -o:../data/updateImageUrls.csv -
 
 ### 📜 pylon2csv (BOEP)
 
+#### prep
+
 as a preparation for importing Pylon/BOEP data into Beehive
 
 you need
@@ -93,6 +95,7 @@ SELECT * FROM `compilation` WHERE `collection` LIKE 'BOEP'
 
 INSERT INTO `compilation` (`id`, `volume`, `start`, `end`, `publication`, `fascicle`, `title`, `collection`, `item`, `short`) VALUES (NULL, '1120', '2024-12-01', '2024-12-01', '2024-12-01', NULL, 'Bulletin of Online Emendations to Papyri 12', 'BOEP', '12', 'BOEP 12'); 
 ```
+#### update lookup files for register and edition
 
 update ```BEEHIVE_REGISTER.xml``` in ```papyX/data```
 
@@ -114,8 +117,15 @@ BEEHIVE_REGISTER.xml
     <register id="85335" tm="786064" hgv="" ddb="" dclp="psi;17;1673"/>
     <register id="85336" tm="64525" hgv="64525" ddb="mper.ns;13;7" dclp="tm;;64525"/>
 </list>
+
+```
+update ```BEEHIVE_EDITON.xml``` in ```papyX/data```
+
+```sql
+SELECT CONCAT_WS('', '<edition id="', id, '" title="', title, '"/>') FROM `edition`;
 ```
 
+#### run conversion script
 
 place ```pylon.xml``` in data folder of papyX project and run script
 
