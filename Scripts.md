@@ -95,7 +95,9 @@ SELECT * FROM `compilation` WHERE `collection` LIKE 'BOEP'
 
 INSERT INTO `compilation` (`id`, `volume`, `start`, `end`, `publication`, `fascicle`, `title`, `collection`, `item`, `short`) VALUES (NULL, '1120', '2024-12-01', '2024-12-01', '2024-12-01', NULL, 'Bulletin of Online Emendations to Papyri 12', 'BOEP', '12', 'BOEP 12'); 
 ```
-#### ❷ update lookup files for register and edition
+#### ❷ update beehive::register
+…
+#### ❸ update lookup files for register and edition
 
 update ```BEEHIVE_REGISTER.xml``` in ```papyX/data```
 
@@ -125,7 +127,7 @@ update ```BEEHIVE_EDITON.xml``` in ```papyX/data```
 SELECT CONCAT_WS('', '<edition id="', id, '" title="', title, '"/>') FROM `edition`;
 ```
 
-#### ❸ run conversion script
+#### ❹ run conversion script
 
 place ```pylon.xml``` in data folder of papyX project and run script
 
