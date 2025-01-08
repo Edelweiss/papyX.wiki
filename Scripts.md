@@ -155,6 +155,7 @@ java -Xms512m -Xmx1536m net.sf.saxon.Transform -o:data/pylon2csv.csv -it:PYLONxC
 
 ### 📜 xpath replacement (Pylon)
 
+⚠️ Benötigt Saxon 12 (bwz. >10, 9 ging hat die xpath reflection API nicht gereicht)
 
 place ```editorial.xml``` in data folder of papyX project and run script
 
