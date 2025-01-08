@@ -176,3 +176,8 @@ place ```editorial.xml``` in data folder of papyX project and run script
                 </list>
             </div>
 ```
+
+run script
+```bash
+java -Xms512m -Xmx1536m net.sf.saxon.Transform -o:data/xpathReplacement.csv -it:APPLY_CHANGES  -xsl:xslt/xpathReplacement.xsl
+```
