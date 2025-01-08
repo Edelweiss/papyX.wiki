@@ -151,3 +151,28 @@ place ```pylon.xml``` in data folder of papyX project and run script
 ```
 java -Xms512m -Xmx1536m net.sf.saxon.Transform -o:data/pylon2csv.csv -it:PYLONxCSV  -xsl:xslt/pylon2csv.xsl SOURCE=97060 COMPILATION_ID=33
 ```
+
+
+### 📜 xpath replacement (Pylon)
+
+
+place ```editorial.xml``` in data folder of papyX project and run script
+
+```xml
+<div type="corrections">
+                <list>
+                    <!-- Stützpunkte: container (div) start (lb, z.B. 16, inklusive) stop (lb, z.B. 17, exclusive) -->
+                    <item n="1">
+                        <ref target="https://github.com/papyri/idp.data/blame/master/DDB_EpiDoc_XML/p.ross.georg/p.ross.georg.3/p.ross.georg.3.1.xml"/>
+                        <list type="replacements">
+                            <item n="1">
+                                <ref target="https://github.com/papyri/idp.data/blame/master/DDB_EpiDoc_XML/p.ross.georg/p.ross.georg.3/p.ross.georg.3.1.xml#//div[@n='r']/ab/node()[preceding-sibling::lb[@n='16']][following-sibling::lb[@n='17']]"/>
+                                <p change="replacement"><lb n="16" break="no"/>ψαι αὐτῷ τὰ περὶ τῆς πολέως <app type="editorial"><lem resp="E. Chepel, Pylon 6 (2024) 4 §6"><choice><reg>Κυνῶν</reg><orig><unclear>Κ</unclear>υνῶγ</orig></choice></lem><rdg><supplied reason="lost">ἐ</supplied>κ <choice><reg><supplied reason="omitted">κ</supplied>οινοῦ</reg><orig>υνοῦ</orig></choice></rdg></app> καὶ ὁ ἄρτος εἰ ἀναρπάζεται.
+
+    </p>
+                            </item>
+                        </list>
+                    </item>
+                </list>
+            </div>
+```
