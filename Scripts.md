@@ -165,13 +165,13 @@ place ```editorial.xml``` in data folder of papyX project and run script
                     <item n="1"><!-- Datei 1 -->
                         <ref target="https://github.com/papyri/idp.data/blame/master/DDB_EpiDoc_XML/p.ross.georg/p.ross.georg.3/p.ross.georg.3.1.xml"/>
                         <list type="replacements">
-                            <item n="1">
+                            <item n="1"><!-- Replacement 1.1 -->
                                 <ref target="https://github.com/papyri/idp.data/blame/master/DDB_EpiDoc_XML/p.ross.georg/p.ross.georg.3/p.ross.georg.3.1.xml#//div[@n='r']/ab/node()[preceding-sibling::lb[@n='16']][following-sibling::lb[@n='17']]"/>
                                 <p change="replacement"><lb n="16" break="no"/>ψαι αὐτῷ τὰ περὶ τῆς πολέως <app type="editorial"><lem resp="E. Chepel, Pylon 6 (2024) 4 §6"><choice><reg>Κυνῶν</reg><orig><unclear>Κ</unclear>υνῶγ</orig></choice></lem><rdg><supplied reason="lost">ἐ</supplied>κ <choice><reg><supplied reason="omitted">κ</supplied>οινοῦ</reg><orig>υνοῦ</orig></choice></rdg></app> καὶ ὁ ἄρτος εἰ ἀναρπάζεται.
 
     </p>
                             </item>
-                            <item n="2">
+                            <item n="2"><!-- Replacement 1.2 -->
                                 <ref target="https://github.com/papyri/idp.data/blame/master/DDB_EpiDoc_XML/p.ross.georg/p.ross.georg.3/p.ross.georg.3.1.xml#//div[@n='r']/ab/node()[preceding-sibling::lb[@n='23']][following-sibling::lb[@n='24']]"/>
                                 <p change="replacement"><lb n="23"/>αὐτὰς, ἐὰν μή σοι ἦν ἐκεῖνος, <app type="editorial"><lem resp="E. Chepel, Pylon 6 (2024) 4 §10">πλήρης</lem><rdg>πειρῇς</rdg></app> δοῦσ<unclear>α</unclear><supplied reason="lost">τὸ</supplied>ν <choice><reg>σῖτον</reg><orig>σεῖτ<supplied reason="lost">ο</supplied>ν</orig></choice>. 
 
@@ -183,13 +183,13 @@ place ```editorial.xml``` in data folder of papyX project and run script
                     <item n="2"><!-- Datei 2 -->
                         <ref target="https://github.com/papyri/idp.data/blame/master/DDB_EpiDoc_XML/p.ross.georg/p.ross.georg.3/p.ross.georg.3.9.xml"/>
                         <list type="replacements">
-                            <item n="1">
+                            <item n="1"><!-- Replacement 2.1 -->
                                 <ref target="https://github.com/papyri/idp.data/blame/master/DDB_EpiDoc_XML/p.ross.georg/p.ross.georg.3/p.ross.georg.3.9.xml#//ab/node()[preceding-sibling::lb[@n='8']][following-sibling::lb[@n='9']]"/>
                                 <p change="replacement"><lb n="8"/>ὁ τοῦ <app type="editorial"><lem resp="E. Chepel, Pylon 6 (2024) 4 §12"><unclear>Φ</unclear>λαυίου</lem><rdg><unclear>Σ</unclear><supplied reason="lost">ε</supplied>λευίου</rdg></app> καὶ Ἄγαθος ὁ ἡμέτερος ἅμα τοῖς 
 
     </p>
                             </item>
-                            <item n="2">
+                            <item n="2"><!-- Replacement 2.2 -->
                                 <ref target="https://github.com/papyri/idp.data/blame/master/DDB_EpiDoc_XML/p.ross.georg/p.ross.georg.3/p.ross.georg.3.9.xml#//ab/node()[preceding-sibling::lb[@n='18']][following-sibling::lb[@n='20']]"/>
                                 <p change="replacement"><lb n="18"/>οἴνου <app type="editorial"><lem resp="E. Chepel, Pylon 6 (2024) 4 §18"><choice><reg>χρύσινον</reg><orig>χρυσίνων</orig></choice></lem><rdg>χρυσίνων</rdg></app> <num value="4">τεσσάρων</num> <app type="editorial"><lem resp="E. Chepel, Pylon 6 (2024) 4 §18"><choice><reg>διζῴδον</reg><orig>διζόͅτων</orig></choice></lem><rdg><choice><reg>διζῴδων</reg><orig>διζόͅτων</orig></choice></rdg></app> <app type="editorial"><lem resp="E. Chepel, Pylon 6 (2024) 4 §18"><choice><reg>παλαιοχάρακτον</reg><orig>παλεοχαράκτων</orig></choice></lem><rdg><choice><reg>παλαιοχαράκτων</reg><orig>παλεοχαράκτων</orig></choice></rdg></app>, 
 
@@ -197,7 +197,7 @@ place ```editorial.xml``` in data folder of papyX project and run script
 
     </p>
                             </item>
-                            <item n="3">
+                            <item n="3"><!-- Replacement 2.3 -->
                                 <ref target="https://github.com/papyri/idp.data/blame/master/DDB_EpiDoc_XML/p.ross.georg/p.ross.georg.3/p.ross.georg.3.9.xml#//ab/node()[preceding-sibling::lb[@n='22']][following-sibling::lb[@n='23']]"/>
                                 <p change="replacement"><lb n="22" break="no"/>νοια <choice><reg>διαφυλάξειεν</reg><orig>διαφυλάξιεν</orig></choice> <app type="editorial"><lem resp="E. Chepel, Pylon 6 (2024) 4 §7">εὐτελῆ</lem><rdg>εὐπετῆ</rdg></app> βίον 
 
