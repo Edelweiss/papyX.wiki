@@ -209,7 +209,7 @@ place ```editorial.xml``` in data folder of papyX project and run script
             </div>
 ```
 
-⚠️ Alles, was zwischen ```<p change="replacement">```und ```</p>``` muss exakt so notiert werden, wie es am Ende im Dokument erscheinen soll, inklusive Umbrüchen, Einrückungen und Leerzeichen. Siehe z.B. die Leerzeile hinter einer tei:lb-Zeile. Oder die Einrückung eines tei:lb-Tags wie bei Replacement 2.2.
+⚠️ Alles, was zwischen ```<p change="replacement">```und ```</p>``` muss exakt so notiert werden, wie es am Ende im Dokument erscheinen soll, inklusive Umbrüchen, Einrückungen und Leerzeichen. Siehe z.B. die Leerzeile hinter einer tei:lb-Zeile. Oder die Einrückung eines tei:lb-Tags wie lb no. 19 bei Replacement 2.2.
 
 run script
 ```bash
