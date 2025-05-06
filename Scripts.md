@@ -55,7 +55,7 @@ papy:range($from, $to)
 | **DATA_FILE**     | FODS document containing TM number or HGV number and the corresponding image urls | *../data/imageUrls.fods* | *../data/imageUrls.fods* or *../data/Gießen.fods* |
 | **TABLE**         | name of the table or tab which contains the image urls | *images* | *Tabelle 1* or *listFromMicucci* |
 | **ID_COLUMN**     | number of the column containing the id (i.e. HGV or TM numbers) | *1*  | *1* |
-| **URL_COLUMN**    | number of the column containing the image urls (i.e. the http or https links) | *2* | *4* |
+| **URL_COLUMN**    | number of the column containing the image urls (i.e. the http or https links); can now be multiples separated by comma | *2* | *4* |
 | **IDENTIFIER**    | whether id represents HGV or TM number | *HGV* | *HGV* or *TM* |
 | **HEADER**        | number of header lines in the input document | *1* | *0*, *1*, *2* |
 | **KILL_URL**      | all figure graphic urls containing this string will be dropped during id transformation | none | *http* or *bl.uk.manuscript* |
