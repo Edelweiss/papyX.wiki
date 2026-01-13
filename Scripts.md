@@ -29,7 +29,7 @@ Run as a stand-alone to produce an XML file and a CSV version:
 
 XML
 ```
-java -Xms512m -Xmx1536m net.sf.saxon.Transform -o:data/IDNOS.xml -it:GET_IDNOS -xsl:xslt/getIdnos.xsl > getIdnos
+java -Xms512m -Xmx1536m net.sf.saxon.Transform -o:data/IDNOS.xml -it:GET_IDNOS -xsl:xslt/getIdnos.xsl
 ```
 
 CSV (run XML first!)
