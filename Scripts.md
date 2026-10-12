@@ -104,7 +104,7 @@ you need
 create new compilation in Beehive
 
 ```sql
-SELECT * FROM `compilation` WHERE `collection` LIKE 'BOEP' 
+SELECT * FROM `compilation` WHERE `collection` LIKE '%BOEP%' 
 
 INSERT INTO `compilation` (`id`, `volume`, `start`, `end`, `publication`, `fascicle`, `title`, `collection`, `item`, `short`) VALUES (NULL, '1120', '2024-12-01', '2024-12-01', '2024-12-01', NULL, 'Bulletin of Online Emendations to Papyri 12', 'BOEP', '12', 'BOEP 12'); 
 ```
